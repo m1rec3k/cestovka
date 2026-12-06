@@ -108,10 +108,107 @@ h1,h2,h3 {
 .vyhody {
     display: grid;
     grid-template-columns: 1fr;
+    gap: var(--medzera-m);
 }
 
 .vyhoda {
     background-color: var(--pozadie-biela);
     padding: var(--medzera-m);
-    box-shadow: 0, 2px, 8px;
+    box-shadow: 0 2px 8px rgb(0,0,0,0.1);
+}
+
+.vyhoda:hover {
+    transform: translateY(-4px);
+}
+
+.vyhoda__nazov {
+    color: var(--primarna);
+}
+
+.vyhoda__text {
+    color: var(--text-stredny);
+}
+
+.destinacie {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--medzera-m);
+}
+
+.destinacia {
+    background-color: var(--pozadie-biela);
+    box-shadow: 0 2px 8px rgb(0, 0, 0, 0.1);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+
+.destinacia__nazov {
+    color: black;
+    font-weight: 700;
+    padding: var(--medzera-s);
+}
+
+.destinacia__text {
+    color: var(--text-stredny);
+    padding: var(--medzera-s);
+}
+
+.destinacia__cena {
+    color: var(--akcent);
+    font-weight: 600;
+    font-size: large;
+    padding: var(--medzera-s);
+}
+
+.tlacidlo2 {
+    background-color: var(--akcent);
+    padding: 0.45rem var(--medzera-m);
+    border-radius: 4px;
+    font-weight: 600;
+    transition: all, 0.3s;
+    color: white;
+    margin: var(--medzera-m);
+} 
+
+.destinacia img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.paticka {
+    background-color: var(--text-tmavy);
+    color: var(--pozadie-biela);
+    padding: var(--medzera-l) 0 var(--medzera-m);
+}
+
+.paticka__blok {
+    margin-bottom: var(--medzera-l);
+}
+
+.paticka__nadpis {
+    color: var(--akcent);
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: var(--medzera-s);
+}
+
+.paticka__text {
+    line-height: 1.5;
+    margin-bottom: var(--medzera-s);
+}
+
+.paticka__oddelovac {
+    border-top: 1px solid rgba(255, 255, 255, 0.35);
+margin: var(--medzera-l) 0 var(--medzera-m);
+}
+
+.paticka__copyright {
+text-align: center;
+font-size: 0.9rem;
+color: rgba(255, 255, 255, 0.27);
+border-top: 2px solid #ffffff23;
+padding: var(--medzera-m);
 }

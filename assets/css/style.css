@@ -76,6 +76,7 @@ h1,h2,h3 {
 .hero{
     background: linear-gradient(135deg, var(--primarna), var(--primarna-tmava));
     padding: var(--medzera-m);
+    color: var(--pozadie-biela);
 }
 
 .hero_nadpis{
@@ -101,7 +102,7 @@ h1,h2,h3 {
 }
 
 
-.dovody__nadpis {
+.dovody_nadpis {
     text-align: center;
 }
 
@@ -121,11 +122,11 @@ h1,h2,h3 {
     transform: translateY(-4px);
 }
 
-.vyhoda__nazov {
+.vyhoda_nazov {
     color: var(--primarna);
 }
 
-.vyhoda__text {
+.vyhoda_text {
     color: var(--text-stredny);
 }
 
@@ -143,18 +144,18 @@ h1,h2,h3 {
 }
 
 
-.destinacia__nazov {
+.destinacia_nazov {
     color: black;
     font-weight: 700;
     padding: var(--medzera-s);
 }
 
-.destinacia__text {
+.destinacia_text {
     color: var(--text-stredny);
     padding: var(--medzera-s);
 }
 
-.destinacia__cena {
+.destinacia_cena {
     color: var(--akcent);
     font-weight: 600;
     font-size: large;
@@ -184,31 +185,70 @@ h1,h2,h3 {
     padding: var(--medzera-l) 0 var(--medzera-m);
 }
 
-.paticka__blok {
+.paticka_blok {
     margin-bottom: var(--medzera-l);
 }
 
-.paticka__nadpis {
+.paticka_nadpis {
     color: var(--akcent);
     font-size: 1.15rem;
     font-weight: 700;
     margin-bottom: var(--medzera-s);
 }
 
-.paticka__text {
+.paticka_text {
     line-height: 1.5;
     margin-bottom: var(--medzera-s);
 }
 
-.paticka__oddelovac {
+.paticka_oddelovac {
     border-top: 1px solid rgba(255, 255, 255, 0.35);
 margin: var(--medzera-l) 0 var(--medzera-m);
 }
 
-.paticka__copyright {
+.paticka_copyright {
 text-align: center;
 font-size: 0.9rem;
 color: rgba(255, 255, 255, 0.27);
 border-top: 2px solid #ffffff23;
 padding: var(--medzera-m);
+}
+
+.sekcia {
+    padding: var(--medzera-x) 0;
+}
+
+.kontajner {
+    width: min(1100px, calc(100% - 2rem));
+    margin: 0 auto;
+}
+
+.sekcia_nadpis {
+    text-align: center;
+    margin-bottom: var(--medzera-l);
+}
+
+.tlacidlo {
+    display: inline-block;
+    background-color: var(--akcent);
+    color: white;
+    padding: 0.75rem var(--medzera-m);
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+@media (min-width: 768px) {
+    .hlavicka {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .navigacia_zoznam {
+        flex-direction: row;
+    }
+
+    .vyhody,
+    .destinacie {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
